@@ -4,26 +4,26 @@
     "name": "螺纹钢",
     "sector": "黑色系",
     "available": true,
-    "label": "偏多",
-    "trend_score": 1,
+    "label": "偏空",
+    "trend_score": -1,
     "sentiment_score": 0,
-    "last_close": 3026.0,
-    "last_date": "2026-12-09",
+    "last_close": 2995.0,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5高于MA20，近5日涨跌幅-0.9%，持仓量变化+9.5%；行业快讯3条（正面0/负面0）；宏观快讯9条（正面0/负面0）"
+    "reason": "MA5低于MA20，近5日涨跌幅-1.9%，持仓量变化+9.6%；行业快讯3条（正面0/负面0）；宏观快讯9条（正面0/负面0）"
   },
   {
     "code": "I0",
     "name": "铁矿石",
     "sector": "黑色系",
     "available": true,
-    "label": "中性",
-    "trend_score": 0,
+    "label": "偏空",
+    "trend_score": -1,
     "sentiment_score": 0,
-    "last_close": 651.0,
-    "last_date": "2026-12-09",
+    "last_close": 642.0,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5低于MA20，近5日涨跌幅-0.4%，持仓量变化+29.0%；行业快讯3条（正面0/负面0）；宏观快讯15条（正面0/负面0）"
+    "reason": "MA5低于MA20，近5日涨跌幅-2.0%，持仓量变化+24.1%；行业快讯3条（正面0/负面0）；宏观快讯15条（正面0/负面0）"
   },
   {
     "code": "M0",
@@ -33,10 +33,10 @@
     "label": "偏空",
     "trend_score": -1,
     "sentiment_score": 0,
-    "last_close": 2930.0,
-    "last_date": "2026-12-09",
+    "last_close": 2934.0,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5高于MA20，近5日涨跌幅-9.6%，持仓量变化-7.6%；行业快讯10条（正面0/负面0）；宏观快讯10条（正面0/负面0）"
+    "reason": "MA5低于MA20，近5日涨跌幅-9.2%，持仓量变化+3.3%；行业快讯10条（正面0/负面0）；宏观快讯10条（正面0/负面0）"
   },
   {
     "code": "C0",
@@ -46,10 +46,10 @@
     "label": "偏空",
     "trend_score": -1,
     "sentiment_score": 0,
-    "last_close": 2143.0,
-    "last_date": "2026-12-09",
+    "last_close": 2148.0,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5低于MA20，近5日涨跌幅-1.2%，持仓量变化+27.4%；行业快讯10条（正面0/负面0）；宏观快讯11条（正面0/负面0）"
+    "reason": "MA5低于MA20，近5日涨跌幅-1.3%，持仓量变化+44.4%；行业快讯10条（正面0/负面0）；宏观快讯11条（正面0/负面0）"
   },
   {
     "code": "P0",
@@ -59,10 +59,10 @@
     "label": "偏多",
     "trend_score": 1,
     "sentiment_score": 0,
-    "last_close": 8606.0,
-    "last_date": "2026-12-09",
+    "last_close": 8900.0,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5高于MA20，近5日涨跌幅-5.3%，持仓量变化+30.3%；行业快讯10条（正面0/负面0）；宏观快讯14条（正面0/负面0）"
+    "reason": "MA5高于MA20，近5日涨跌幅-1.0%，持仓量变化+25.2%；行业快讯10条（正面0/负面0）；宏观快讯14条（正面0/负面0）"
   },
   {
     "code": "CU0",
@@ -72,10 +72,10 @@
     "label": "偏空",
     "trend_score": -1,
     "sentiment_score": 0,
-    "last_close": 93750.0,
-    "last_date": "2026-12-09",
+    "last_close": 93950.0,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5低于MA20，近5日涨跌幅+0.3%，持仓量变化-1.7%；行业快讯220条（正面0/负面0）；宏观快讯389条（正面0/负面0）"
+    "reason": "MA5低于MA20，近5日涨跌幅-0.8%，持仓量变化+0.4%；行业快讯221条（正面0/负面0）；宏观快讯389条（正面0/负面0）"
   },
   {
     "code": "AU0",
@@ -85,23 +85,23 @@
     "label": "中性",
     "trend_score": 1,
     "sentiment_score": -1,
-    "last_close": 808.2,
-    "last_date": "2026-12-09",
+    "last_close": 814.5,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5高于MA20，近5日涨跌幅+4.2%，持仓量变化+3.3%；行业快讯222条（正面3/负面33）；宏观快讯404条（正面2/负面24）；快讯提及“加息”"
+    "reason": "MA5高于MA20，近5日涨跌幅+2.9%，持仓量变化+3.6%；行业快讯223条（正面3/负面33）；宏观快讯404条（正面2/负面24）；快讯提及“加息”"
   },
   {
     "code": "AG0",
     "name": "白银",
     "sector": "贵金属",
     "available": true,
-    "label": "中性",
-    "trend_score": 1,
+    "label": "偏空",
+    "trend_score": -1,
     "sentiment_score": -1,
-    "last_close": 10716.0,
-    "last_date": "2026-12-09",
+    "last_close": 10847.0,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5高于MA20，近5日涨跌幅+4.3%，持仓量变化-0.7%；行业快讯220条（正面3/负面33）；宏观快讯400条（正面2/负面24）；快讯提及“加息”"
+    "reason": "MA5高于MA20，近5日涨跌幅-1.1%，持仓量变化-5.6%；行业快讯221条（正面3/负面33）；宏观快讯400条（正面2/负面24）；快讯提及“加息”"
   },
   {
     "code": "MA0",
@@ -111,22 +111,22 @@
     "label": "偏空",
     "trend_score": -1,
     "sentiment_score": 0,
-    "last_close": 3318.0,
-    "last_date": "2026-12-09",
+    "last_close": 3180.0,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5高于MA20，近5日涨跌幅-0.6%，持仓量变化-17.4%；行业快讯208条（正面0/负面0）；宏观快讯408条（正面0/负面0）"
+    "reason": "MA5高于MA20，近5日涨跌幅-6.1%，持仓量变化-1.3%；行业快讯209条（正面0/负面0）；宏观快讯408条（正面0/负面0）"
   },
   {
     "code": "TA0",
     "name": "PTA",
     "sector": "能化",
     "available": true,
-    "label": "偏空",
-    "trend_score": -1,
+    "label": "中性",
+    "trend_score": 0,
     "sentiment_score": 0,
-    "last_close": 6114.0,
-    "last_date": "2026-12-09",
+    "last_close": 6106.0,
+    "last_date": "2026-12-10",
     "foreign": null,
-    "reason": "MA5高于MA20，近5日涨跌幅-0.9%，持仓量变化-12.9%；行业快讯208条（正面0/负面0）；宏观快讯406条（正面0/负面0）"
+    "reason": "MA5高于MA20，近5日涨跌幅-0.2%，持仓量变化-15.0%；行业快讯209条（正面0/负面0）；宏观快讯406条（正面0/负面0）"
   }
 ]
